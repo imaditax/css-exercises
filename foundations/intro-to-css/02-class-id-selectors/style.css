@@ -1,1 +1,18 @@
 /* Add CSS Styling */
+.hi {
+    background-color: pink;
+    font-weight: bold;
+}
+#num2{
+    color: blue;
+    font-size: x-large ;
+}
+.cool {
+    font-size: large;
+    font-weight: normal;
+}
+#num4{
+    background-color: yellow;
+    font-size: larger;
+    font-weight: bold;
+}
